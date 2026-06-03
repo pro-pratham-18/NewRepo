@@ -37,4 +37,6 @@ int main(){
 //return type can be changed , void(if printing using cout ) , int(  return mid(when found) , return -1 (when not found)), boolean (return true(when found), return false(when not found ) )
 
 // it is basically a two pointer approch 
-// left pointer at starting right pointer at the end 
+// left pointer at starting right pointer at the end
+
+// recent changes in branch 1
